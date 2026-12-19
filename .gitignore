@@ -1,0 +1,90 @@
+# GitHub: source, tests, generic recognition assets and configuration only.
+# Original files remain on this machine; restore private runtime data locally.
+
+# Python/build/editor caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+
+# Credentials and local settings
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.*
+secrets.*
+
+# Local hand history, opponent records and session data
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.db-wal
+*.db-shm
+*.db-journal
+*.jsonl
+*.csv
+*.xlsx
+*.log
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.webm
+*.zip
+*.7z
+*.rar
+/assistant_sessions/
+/hand_imports/
+/history_backups/
+/live_recordings/
+/panel_backups/
+/poker_ai_pro_reports/
+
+# Historical independent snapshots (formal project lives at the root)
+/muse_selective_v17/
+/profile_engine_v18/
+/solver_offline_v20/
+/offline_tree_v21/
+
+# Private identity data and operational notes
+/assistant_name_templates/
+/poker_ai_pro/h5_name_templates.npz
+/poker_ai_pro/history/profile_review_holds.json
+/AGENTS.md
+/PANEL_V47_MEMORY.md
+/手牌数据库说明.md
+
+# Large/identifiable raw screenshots, generated root evidence and logs
+/*.png
+/*.jpg
+/*.jpeg
+/*.txt
+!/*requirements*.txt
+!/action_bet_reference.png
+!/action_raise_reference.png
+!/dealer_button_reference.png
+!/moving_chip_reference.png
+!/wager_172_reference.png
+/poker_ai_pro/legacy_h5/full-*.png
+/poker_ai_pro/legacy_h5/compact-*.png
+
+# Generated research outputs, not their source
+/lab9/results/
+/study50s/results/
+
+# Local one-time upload launcher
+/upload_github_once.cmd

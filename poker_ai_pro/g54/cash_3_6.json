@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "table_type": "cash",
+  "seats": 9,
+  "small_blind": 3,
+  "big_blind": 6,
+  "ante": 3,
+  "ante_scope": "dealt_players",
+  "rake": {
+    "rate_bps": 300,
+    "hand_cap": 18,
+    "eligibility": "unknown",
+    "basis": "unknown",
+    "rounding": "unknown",
+    "allocation": "unknown"
+  },
+  "odd_chip_policy": "unknown",
+  "insurance_policy": "unknown",
+  "special_reward_policy": "unknown",
+  "classic_squid": {
+    "holder_marker": "pink_avatar_top_right",
+    "remaining_counter": "table_top_left_number",
+    "initial_count": null,
+    "reward": "unknown",
+    "penalty": "unknown",
+    "allocation": "unknown",
+    "trigger": "unknown",
+    "reset": "unknown"
+  }
+}

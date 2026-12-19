@@ -1,0 +1,106 @@
+{
+  "training_count": 108,
+  "cells": [
+    {
+      "street": "flop",
+      "spr": 2.0,
+      "count": 12,
+      "upside_pot": 0.12930345584322087,
+      "upside_pot_count": 12,
+      "downside_pot": 0.060416315817825486,
+      "downside_pot_count": 12,
+      "realization": 1.132479770900029,
+      "realization_count": 12
+    },
+    {
+      "street": "flop",
+      "spr": 4.0,
+      "count": 12,
+      "upside_pot": 0.1511500856757092,
+      "upside_pot_count": 12,
+      "downside_pot": 0.08904522703291616,
+      "downside_pot_count": 12,
+      "realization": 1.1389191769795188,
+      "realization_count": 12
+    },
+    {
+      "street": "flop",
+      "spr": 8.0,
+      "count": 12,
+      "upside_pot": 0.12690193162286523,
+      "upside_pot_count": 12,
+      "downside_pot": 0.06612337369400284,
+      "downside_pot_count": 12,
+      "realization": 1.1341278809858848,
+      "realization_count": 12
+    },
+    {
+      "street": "river",
+      "spr": 2.0,
+      "count": 12,
+      "upside_pot": 0.0,
+      "upside_pot_count": 12,
+      "downside_pot": 0.0,
+      "downside_pot_count": 12,
+      "realization": 1.0,
+      "realization_count": 12
+    },
+    {
+      "street": "river",
+      "spr": 4.0,
+      "count": 12,
+      "upside_pot": 0.0,
+      "upside_pot_count": 12,
+      "downside_pot": 0.0,
+      "downside_pot_count": 12,
+      "realization": 1.0,
+      "realization_count": 12
+    },
+    {
+      "street": "river",
+      "spr": 8.0,
+      "count": 12,
+      "upside_pot": 0.0,
+      "upside_pot_count": 12,
+      "downside_pot": 0.0,
+      "downside_pot_count": 12,
+      "realization": 1.0,
+      "realization_count": 12
+    },
+    {
+      "street": "turn",
+      "spr": 2.0,
+      "count": 12,
+      "upside_pot": 0.05536567326814552,
+      "upside_pot_count": 12,
+      "downside_pot": 0.029446332334616108,
+      "downside_pot_count": 12,
+      "realization": 1.0591576030443726,
+      "realization_count": 12
+    },
+    {
+      "street": "turn",
+      "spr": 4.0,
+      "count": 12,
+      "upside_pot": 0.03632157842949082,
+      "upside_pot_count": 12,
+      "downside_pot": 0.017731791222053914,
+      "downside_pot_count": 12,
+      "realization": 1.0447922228841902,
+      "realization_count": 12
+    },
+    {
+      "street": "turn",
+      "spr": 8.0,
+      "count": 12,
+      "upside_pot": 0.06356007053045248,
+      "upside_pot_count": 12,
+      "downside_pot": 0.0297397944403668,
+      "downside_pot_count": 12,
+      "realization": 1.0687840318963036,
+      "realization_count": 12
+    }
+  ],
+  "method": "Equal-weight dev spot means by street and SPR. Each spot averages equilibrium path mass including compatible hands and public chance. Upside/downside are positive/negative parts of future incremental payoff vs checkdown, normalized by original pot; first-street folds contribute zero. Realization is ratio of expected gross return net of later costs to checkdown return on paths continuing beyond first street; missing if denominator zero. No rake or squid.",
+  "rebuild": "python -B calibrate_deep54.py"
+}
